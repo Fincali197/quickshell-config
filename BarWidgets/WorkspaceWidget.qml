@@ -1,3 +1,5 @@
+pragma ComponentBehavior: Bound
+
 import "../Theme"
 import QtQuick
 import Quickshell.Hyprland
@@ -22,6 +24,8 @@ RowLayout {
 
         delegate: Rectangle {
             id: indicatorWrapper
+
+			required property int index
 
             property int wsId: index + 1
 
@@ -49,9 +53,9 @@ RowLayout {
                 }
 
                 implicitWidth: indicatorWrapper.wsId == Hyprland.focusedWorkspace?.id ?? null ? implicitHeight * 2 : implicitHeight
-                implicitHeight: 10 + Theme.borderWidth
+                implicitHeight: 11
                 radius: 5
-                border.width: hasSomething ? 0 : Theme.borderWidth
+                border.width: hasSomething ? 0 : 1
                 border.color: Theme.secondaryBackgroundColor
             }
         }

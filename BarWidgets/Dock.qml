@@ -27,7 +27,7 @@ RowLayout {
 
             width: Math.min(parent.width, Theme.dockWidth * 10 / 12)
 
-            horizontalAlignment: Text.AlignHCenter
+            horizontalAlignment: Theme.minimal ? Text.AlignLeft : Text.AlignHCenter
             verticalAlignment: Text.AlignVCenter
         }
     }

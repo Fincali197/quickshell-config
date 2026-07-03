@@ -42,7 +42,7 @@ PanelWindow {
             rightMargin: Theme.rightMargin
             topMargin: 0
         }
-        spacing: 10
+        spacing: Theme.barWidgetGap
 
         ThemedRectangle {
 
