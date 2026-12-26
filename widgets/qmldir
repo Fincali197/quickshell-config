@@ -1,0 +1,10 @@
+Clock 1.0 Clock.qml
+System 1.0 System.qml
+Volume 1.0 Volume.qml
+Microphone 1.0 Microphone.qml
+Workspaces 1.0 Workspaces.qml
+Brightness 1.0 Brightness.qml
+NotificationPanel 1.0 NotificationPanel.qml
+Wifi 1.0 Wifi.qml
+Bluetooth 1.0 Bluetooth.qml
+Calendar 1.0 Calendar.qml

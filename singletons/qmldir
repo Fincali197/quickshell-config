@@ -1,0 +1,7 @@
+singleton Time 1.0 Time.qml
+singleton Splash 1.0 Splash.qml
+singleton IPC 1.0 IPC.qml
+singleton SystemStats 1.0 SystemStats.qml
+singleton Audio 1.0 Audio.qml
+singleton BrightnessUtil 1.0 BrightnessUtil.qml
+singleton Network 1.0 Network.qml
