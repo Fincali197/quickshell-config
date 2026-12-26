@@ -4,8 +4,8 @@ import QtQuick
 import Quickshell
 
 Singleton {
-	// Cool blue one
 	// readonly property color primaryColor: "#7789A3"
+	// blue #7789A3
 	// green #849B76
 	// purple #9986B5
 	// pink #B4869C
